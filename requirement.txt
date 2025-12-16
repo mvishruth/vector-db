@@ -2,10 +2,13 @@ unstructured
 tiktoken
 pinecone
 pypdf
-openai
-langchain
+
 langchain-community
 langchain-text-splitters
+langchain>=0.1.0
+langchain-openai>=0.1.0
+langchain-pinecone>=0.1.0
+openai>=1.0.0
 pandas
 numpy
 python-dotenv
